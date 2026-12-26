@@ -4,8 +4,8 @@ I build AI systems that run on real hardware, and software that people use to ru
 
 ## Projects
 
-### [F.L.I.N.T.](https://github.com/Micron2005/Alfred): local-first AI assistant
-Runs a language model on an 8 GB consumer GPU and schedules work across several machines. Includes an MQTT bridge for microcontrollers, CAD integration, and a practice lab where models tackle problems such as robot-arm kinematics.
+### [F.L.I.N.T.](https://github.com/Micron2005/F.L.I.N.T): local-first AI assistant
+Runs a language model on an 8 GB consumer GPU and schedules work across several machines. Includes an MQTT bridge for microcontrollers, CAD integration, and a practice lab where models write code and learn from their mistakes.
 `Python` `asyncio` `NATS` `MQTT` `Ollama`
 
 ### [Element Lab](https://github.com/Micron2005/Element-Lab): virtual science lab · [live](https://element-lab-seven.vercel.app)
@@ -15,6 +15,13 @@ Simulates chemistry, materials and nuclear physics in the browser, backed by abo
 ### [Vultrix](https://github.com/Micron2005/vultrix): business software · [live](https://vultrix.net)
 A multi-tenant subscription product for repair shops and small businesses, with invoicing, inventory, payments and an AI assistant.
 `TypeScript` `Next.js` `PostgreSQL` `Stripe`
+
+### Hardware
+
+- **AI robot** (in progress): a small robot run by an ESP32
+- **Spider-Man mask**: wearable, with moving eye lenses
+- **Drone camera**: controlled remotely with an ESP32
+- **Iron Man-style gauntlet** (in progress): my own design
 
 ### More
 
