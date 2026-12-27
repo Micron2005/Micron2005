@@ -18,10 +18,10 @@ A multi-tenant subscription product for repair shops and small businesses, with 
 
 ### Hardware
 
-- **AI robot** (in progress): a small robot run by an ESP32
-- **Spider-Man mask**: wearable, with moving eye lenses
-- **Drone camera**: controlled remotely with an ESP32
-- **Iron Man-style gauntlet** (in progress): my own design
+- **A.S.H.** (Automated Superior Helper, in progress): a helper robot inspired by H.E.R.B.I.E. from the Fantastic Four; a mini first version, with an ESP32 as its brain, is almost finished
+- **Spider-Man mask**: 3D-printed, with eyes that squint and close; an Arduino Nano drives two servos and linear gears, and an ESP32 controller has a button for each eye and one for both
+- **Iron Man-style gauntlet**: 3D-printed and working; one servo opens two flaps while raising a third that holds a laser
+- **Drone camera**: controlled from an ESP32 connected to the drone's own Wi-Fi signal
 
 ### More
 
